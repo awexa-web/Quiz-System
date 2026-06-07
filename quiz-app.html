@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="welcome-screen" class="screen active">
+      <h1 class="welcome-title">Quiz System</h1>
+      <p class="welcome-sub">
+        A 10-question quiz with 30 seconds per question. Select one answer then
+        move to the next question automatically.
+      </p>
+
+      <button class="btn btn-primary" id="start-btn">Start Quiz</button>
+      <button class="btn btn-home" id="resume-btn" style="display: none">
+        Resume Quiz
+      </button>
+    </div>
+
+    <div id="quiz-screen" class="screen">
+      <div>
+        <h2>FSE quiz</h2>
+      </div>
+      <div class="top-bar">
+        <div class="question-counter">
+          Question <strong id="q-current">1</strong> of <strong>10</strong>
+        </div>
+        <div class="top-actions">
+          <button class="btn btn-home" id="home-btn">Home</button>
+        </div>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-text" id="question-text"></div>
+        <div class="timer-row">
+          <div>Time left:</div>
+          <div class="timer-text" id="timer-text">30</div>
+        </div>
+        <div class="options-grid" id="options-grid"></div>
+      </div>
+
+      <div class="nav-row">
+        <button class="btn btn-home" id="prev-btn">Prev</button>
+        <button class="btn btn-home" id="next-btn">Next</button>
+      </div>
+      <div class="center-row">
+        <button class="btn btn-primary" id="finish-btn">Finish Quiz</button>
+      </div>
+    </div>
+
+    <div id="result-screen" class="screen">
+      <h1 class="welcome-title">Results</h1>
+      <div class="result-hero">
+        <div class="score">
+          <div class="score-circle">
+            <div class="score-num" id="res-score">0/10</div>
+
+            <div class="score-label">Score</div>
+          </div>
+          <div>
+            <div class="result-message" id="res-message"></div>
+           
+            <div class="result-sub" id="res-pct"></div>
+          </div>
+        </div>
+
+        <div class="results">
+          <div class="result result-correct">
+            <div class="result-value" id="res-correct">0</div>
+            <div class="result-discrp">Correct</div>
+          </div>
+          <div class="result wrong-result">
+            <div class="result-value" id="wrong-result">0</div>
+            <div class="result-discrp">Incorrect</div>
+          </div>
+          <div class="result rs-skip">
+            <div class="result-value" id="unansred-result">0</div>
+            <div class="result-discrp">Unanswered</div>
+          </div>
+          <div class="result rs-pct">
+            <div class="result-value" id="result-percent">0%</div>
+            <div class="result-discrp">Percentage</div>
+          </div>
+        </div>
+        <div class="center-row">
+          <button class="btn btn-primary" id="restart-btn">Try Again</button>
+          <button class="btn btn-home" id="home-result-btn">Home</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
